@@ -5,6 +5,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text>Welcome to my display app!</Text>
+      <Text>Your INR results as follows:</Text>
       <StatusBar style="auto" />
     </View>
   );
